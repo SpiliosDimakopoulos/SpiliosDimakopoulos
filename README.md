@@ -3,7 +3,7 @@
 Technical Product Manager (AI) / AI Systems Engineer. I build AI products end to end, from requirements to production.
 
 **Now**
-- Technical Product Manager (AI) at Pockee: built most of Scout, a shopping AI agent with 25 tools over live prices, promotions and purchase history; automated offer extraction and B2B reporting, saving ~3,000 hours/year
+- Technical Product Manager (AI) at Pockee
 - Building fully automated AI systems that generate, distribute and sell digital products (images, video, audio, 3D) with zero manual work
 - AthenAIos: talk by text or voice with two characters of 402 BC Athens, one speaking Attic Greek; self-hosted fine-tuned LLM, real-time 3D amphora UI (pre-launch)
 
