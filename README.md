@@ -4,8 +4,7 @@ Technical Product Manager (AI) / AI Systems Engineer. I build AI products end to
 
 **Now**
 - Technical Product Manager (AI) at Pockee
-- Building fully automated AI systems that generate, distribute and sell digital products (images, video, audio, 3D) with zero manual work
-- AthenAIos: talk by text or voice with two characters of 402 BC Athens, one speaking Attic Greek; self-hosted fine-tuned LLM, real-time 3D amphora UI (pre-launch)
+- Building fully automated AI systems that generate, distribute and sell digital products with zero manual work
 
 **Research**
 - TwinLens: LLM attribution graphs predict interventions poorly (ρ 0.20); restoring two dropped derivatives lifts it to 0.53, replicated on Qwen3 · [Paper](https://doi.org/10.5281/zenodo.23437556) · [Live](https://spiliosdimakopoulos.github.io/twinlens/) · [Code](https://github.com/SpiliosDimakopoulos/twinlens)
