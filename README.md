@@ -6,7 +6,7 @@ My interests lie in autonomous AI systems, complex systems, artificial life and 
 
 ### Building
 
-- **Master** — Infrastructure coordinating ~20 autonomous AI systems, from idea to deployment, monitoring, repair and independent evaluation.
+- **Autonomous** — Infrastructure coordinating ~20 autonomous AI systems, from idea to deployment, monitoring, repair and independent evaluation.
 - **[Demiourgos](https://demiourgos.app)** — Artificial worlds with language-driven agents, persistent memory, procedural environments and emergent behavior.
 
 ### Research
