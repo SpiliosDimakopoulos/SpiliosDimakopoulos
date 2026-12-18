@@ -1,24 +1,33 @@
 # Spilios Dimakopoulos
 
-Technical Product Manager (AI) / AI Systems Engineer. I build AI products end to end, from requirements to production.
+I build systems that develop a life of their own.
 
-**Now**
-- Technical Product Manager (AI) at Pockee
-- Building fully automated AI systems that generate, distribute and sell digital products with zero manual work
+My interests lie in autonomous AI systems, complex systems, artificial life and emergent behavior.
 
-**Research**
-- TwinLens: LLM attribution graphs predict interventions poorly (ρ 0.20); restoring two dropped derivatives lifts it to 0.53, replicated on Qwen3 · [Paper](https://doi.org/10.5281/zenodo.23437556) · [Live](https://spiliosdimakopoulos.github.io/twinlens/) · [Code](https://github.com/SpiliosDimakopoulos/twinlens)
-- FinTwin: financial digital twin of 390+ US public companies from 15 years of SEC filings, 5,000-path stress tests in the browser, rebuilt weekly at $0 · [Paper](https://doi.org/10.5281/zenodo.23434606) · [Live](https://spiliosdimakopoulos.github.io/fintwin/) · [Code](https://github.com/SpiliosDimakopoulos/fintwin)
-- Secured debt and small-firm exit: 13-year panel of 1.5M UK companies; secured lending cuts exit risk 39% · Revise & Resubmit, JICSB
+### Building
 
-**Open source**
-- 140+ merged PRs: LangChain (87, docs and Redis integration), fairlearn (28), Sentry, DSPy, Scrapy, Dify
-- Fix submitted to circuit-tracer, the attribution-graph library · [PR](https://github.com/decoderesearch/circuit-tracer/pull/123)
+- **Master** — Infrastructure coordinating ~20 autonomous AI systems, from idea to deployment, monitoring, repair and independent evaluation.
+- **[Demiourgos](https://demiourgos.app)** — Artificial worlds with language-driven agents, persistent memory, procedural environments and emergent behavior.
 
-**Before**
-- Adobe Stock: $0 ad-spend generative AI pipeline, 187K+ assets, top 0.5% globally · [Profile](https://stock.adobe.com/gr_en/contributor/211253040/Cobe)
-- AI R&D Engineer: fully offline voice AI on Raspberry Pi for a children's tutoring toy, built in 30 days
+### Research
 
-BSc Management Science & Technology, AUEB (2026) · MicroMasters, IIM Bangalore (in progress)
+- **TwinLens** — Mechanistic interpretability. Restoring two omitted derivatives improved attribution–intervention correlation from 0.20 to 0.53, replicated on Qwen3. [Paper](https://doi.org/10.5281/zenodo.23437556) · [Demo](https://spiliosdimakopoulos.github.io/twinlens/) · [Code](https://github.com/SpiliosDimakopoulos/twinlens)
+- **FinTwin** — Financial digital twins of 390+ US companies using 15 years of SEC filings and 5,000-path Monte Carlo simulations. [Paper](https://doi.org/10.5281/zenodo.23434606) · [Demo](https://spiliosdimakopoulos.github.io/fintwin/) · [Code](https://github.com/SpiliosDimakopoulos/fintwin)
+- **Secured Debt & Firm Exit** — Longitudinal analysis of 1.5M UK companies over 13 years. Revise & Resubmit, JICSB.
 
-[Portfolio](https://spiliosdimakopoulos.com) · [LinkedIn](https://linkedin.com/in/spiliosdimakopoulos)
+### Open Source
+
+140+ merged pull requests across LangChain, Fairlearn, Sentry, DSPy, Scrapy and Dify.
+
+### Previously
+
+- **Pockee** — Technical Product Manager (AI), retail intelligence and data engineering.
+- **IT DEV** — AI R&D Engineer, real-time offline voice AI on Raspberry Pi.
+- **Adobe Stock** — Automated generative pipeline, 187K+ assets, top 0.5% of contributors. [Profile](https://stock.adobe.com/gr_en/contributor/211253040/Cobe)
+
+### Background
+
+Management Science & Technology, Athens University of Economics and Business.  
+Entrepreneurship & Product Marketing Strategy, IIM Bangalore (MicroMasters, ongoing).
+
+[Website](https://spiliosdimakopoulos.com) · [LinkedIn](https://linkedin.com/in/spiliosdimakopoulos) · [Demiourgos](https://demiourgos.app)
