@@ -1,33 +1,27 @@
 # Spilios Dimakopoulos
 
-I build systems that develop a life of their own.
+I build AI systems that do real work, and the checks that show whether the work is right.
 
-My interests lie in autonomous AI systems, complex systems, artificial life and emergent behavior.
+### Now
 
-### Building
+- **[tomlkit](https://github.com/python-poetry/tomlkit)**: co-maintainer since December 2026. The library Poetry uses to edit Python project files.
+- **Master**: looked after about twenty of my AI systems until December 2026. It noticed failures, sent AI workers to repair them, and let separate AI judges decide. Spending was capped and a human approved anything that could not be undone. Now being simplified. Private code.
 
-- **Autonomous** — Infrastructure coordinating ~20 autonomous AI systems, from idea to deployment, monitoring, repair and independent evaluation.
-- **[Demiourgos](https://demiourgos.app)** — Artificial worlds with language-driven agents, persistent memory, procedural environments and emergent behavior.
+### Finding errors nobody sees
+
+- **[langgraph-tla](https://github.com/SpiliosDimakopoulos/langgraph-tla)**: a formal model of how LangGraph saves an agent's progress. It led to two faults not reported before, since reproduced by other users.
+- **[cvxpin](https://github.com/SpiliosDimakopoulos/cvxpin)**: finds wrong answers that CVXPY calls optimal, because each problem's answer is known in advance.
+- **[pickleproof](https://github.com/SpiliosDimakopoulos/pickleproof)**: finds Python exceptions that break a process pool.
 
 ### Research
 
-- **TwinLens** — Mechanistic interpretability. Restoring two omitted derivatives improved attribution–intervention correlation from 0.20 to 0.53, replicated on Qwen3. [Paper](https://doi.org/10.5281/zenodo.23437556) · [Demo](https://spiliosdimakopoulos.github.io/twinlens/) · [Code](https://github.com/SpiliosDimakopoulos/twinlens)
-- **FinTwin** — Financial digital twins of 390+ US companies using 15 years of SEC filings and 5,000-path Monte Carlo simulations. [Paper](https://doi.org/10.5281/zenodo.23434606) · [Demo](https://spiliosdimakopoulos.github.io/fintwin/) · [Code](https://github.com/SpiliosDimakopoulos/fintwin)
-- **Secured Debt & Firm Exit** — Longitudinal analysis of 1.5M UK companies over 13 years. Revise & Resubmit, JICSB.
+- **[TwinLens](https://github.com/SpiliosDimakopoulos/twinlens)**: do maps of an LLM's inner workings predict what really happens? Mostly not: 0.20 correlation over 8,064 edits, 0.53 after restoring two derivatives, and a plain gradient does better still. [Preprint](https://doi.org/10.5281/zenodo.23437556) · [Demo](https://spiliosdimakopoulos.github.io/twinlens/)
+- **[FinTwin](https://github.com/SpiliosDimakopoulos/fintwin)**: crisis simulations of 390+ US companies from their filings, with a paper that also reports where a simple average wins. [Preprint](https://doi.org/10.5281/zenodo.23434606) · [Demo](https://spiliosdimakopoulos.github.io/fintwin/)
 
-### Open Source
+### Worlds
 
-140+ merged pull requests across LangChain, Fairlearn, Sentry, DSPy, Scrapy and Dify.
+- **[Demiourgos](https://demiourgos.app)**: living AI worlds. Talk in Ancient Greek with a charcoal seller of 402 BC Athens, or meet a mind that is born, learns and dies.
 
-### Previously
+I work with AI tools every day. Also merged: LangChain (100+, mostly documentation), fairlearn, Sentry.
 
-- **Pockee** — Technical Product Manager (AI), retail intelligence and data engineering.
-- **IT DEV** — AI R&D Engineer, real-time offline voice AI on Raspberry Pi.
-- **Adobe Stock** — Automated generative pipeline, 187K+ assets, top 0.5% of contributors. [Profile](https://stock.adobe.com/gr_en/contributor/211253040/Cobe)
-
-### Background
-
-Management Science & Technology, Athens University of Economics and Business.  
-Entrepreneurship & Product Marketing Strategy, IIM Bangalore (MicroMasters, ongoing).
-
-[Website](https://spiliosdimakopoulos.com) · [LinkedIn](https://linkedin.com/in/spiliosdimakopoulos) · [Demiourgos](https://demiourgos.app)
+[Website](https://spiliosdimakopoulos.com) · [LinkedIn](https://linkedin.com/in/spiliosdimakopoulos)
