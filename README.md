@@ -2,16 +2,20 @@
 
 I build AI systems that do real work, and the checks that show whether the work is right.
 
-### Now
+### Recent work
 
 - **[tomlkit](https://github.com/python-poetry/tomlkit)**: co-maintainer since December 2026. The library Poetry uses to edit Python project files.
-- **Master**: looked after about twenty of my AI systems until December 2026. It noticed failures, sent AI workers to repair them, and let separate AI judges decide. Spending was capped and a human approved anything that could not be undone. Now being simplified. Private code.
+- **Pockee**: Technical Product Manager for AI, September to December 2026. Took an AI shopping assistant to production, and improved the AI that reads supermarket leaflets.
 
 ### Finding errors nobody sees
 
 - **[langgraph-tla](https://github.com/SpiliosDimakopoulos/langgraph-tla)**: a formal model of how LangGraph saves an agent's progress. It led to two faults not reported before, since reproduced by other users.
 - **[cvxpin](https://github.com/SpiliosDimakopoulos/cvxpin)**: finds wrong answers that CVXPY calls optimal, because each problem's answer is known in advance.
 - **[pickleproof](https://github.com/SpiliosDimakopoulos/pickleproof)**: finds Python exceptions that break a process pool.
+
+### Also built
+
+- **Master**: looked after about twenty of my AI systems until December 2026. It noticed failures, sent AI workers to repair them, and let separate AI judges decide. Spending was capped and a human approved anything that could not be undone. Now being simplified. Private code.
 
 ### Research
 
