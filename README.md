@@ -13,6 +13,10 @@ I build AI systems that do real work, and the checks that show whether the work 
 - **[cvxpin](https://github.com/SpiliosDimakopoulos/cvxpin)**: finds wrong answers that CVXPY calls optimal, because each problem's answer is known in advance.
 - **[pickleproof](https://github.com/SpiliosDimakopoulos/pickleproof)**: finds Python exceptions that break a process pool.
 
+### Fixing other people's bugs
+
+- Merged this December in **[Prefect](https://github.com/PrefectHQ/prefect/pull/24681)**, **[ImageMagick](https://github.com/ImageMagick/ImageMagick/pull/9318)**, **[hunspell](https://github.com/hunspell/hunspell/pull/1201)**, **[Scalene](https://github.com/plasma-umass/scalene/pull/1196)** and **[fastavro](https://github.com/fastavro/fastavro/pull/968)**. [What went wrong in each, and the rest](FIXES.md).
+
 ### Also built
 
 - **Master**: looked after about twenty of my AI systems until December 2026. It noticed failures, sent AI workers to repair them, and let separate AI judges decide. Spending was capped and a human approved anything that could not be undone. Now being simplified. Private code.
