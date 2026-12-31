@@ -2,20 +2,26 @@
 
 I build AI systems that do real work, and the checks that show whether the work is right.
 
-### Recent work
+### Projects I help maintain
 
 - **[tomlkit](https://github.com/python-poetry/tomlkit)**: co-maintainer since December 2026. The library Poetry uses to edit Python project files.
+- **[rhandsontable](https://github.com/jrowen/rhandsontable)**: co-maintainer since December 2026. Editable, spreadsheet-like tables for R and Shiny.
+- **[go-noto-universal](https://github.com/satbyy/go-noto-universal)**: collaborator since December 2026. Noto fonts for many scripts, merged into single files. My first two fixes there are merged.
+- **[xml2lua](https://github.com/manoelcampos/xml2lua)**: collaborator since December 2026, after its author looked for a new maintainer. Converts XML to Lua tables and back.
+
+### Recent work
+
 - **Pockee**: Technical Product Manager for AI, September to December 2026. Took an AI shopping assistant to production, and improved the AI that reads supermarket leaflets.
 
 ### Finding errors nobody sees
 
-- **[langgraph-tla](https://github.com/SpiliosDimakopoulos/langgraph-tla)**: a formal model of how LangGraph saves an agent's progress. It led to two faults not reported before, since reproduced by other users.
+- **[langgraph-tla](https://github.com/SpiliosDimakopoulos/langgraph-tla)**: a formal model of how LangGraph saves an agent's progress. It shows three ways a failed save can lose more than that save, all reproduced by other users.
 - **[cvxpin](https://github.com/SpiliosDimakopoulos/cvxpin)**: finds wrong answers that CVXPY calls optimal, because each problem's answer is known in advance.
 - **[pickleproof](https://github.com/SpiliosDimakopoulos/pickleproof)**: finds Python exceptions that break a process pool.
 
 ### Fixing other people's bugs
 
-- Merged this December in **[Prefect](https://github.com/PrefectHQ/prefect/pull/24681)**, **[ImageMagick](https://github.com/ImageMagick/ImageMagick/pull/9318)**, **[hunspell](https://github.com/hunspell/hunspell/pull/1201)**, **[Scalene](https://github.com/plasma-umass/scalene/pull/1196)** and **[fastavro](https://github.com/fastavro/fastavro/pull/968)**. [What went wrong in each, and the rest](FIXES.md).
+- Merged this December in **[Prefect](https://github.com/PrefectHQ/prefect/pull/24681)**, **[ImageMagick](https://github.com/ImageMagick/ImageMagick/pull/9318)**, **[hunspell](https://github.com/hunspell/hunspell/pull/1201)**, **[Scalene](https://github.com/plasma-umass/scalene/pull/1196)**, **[fastavro](https://github.com/fastavro/fastavro/pull/968)**, **[Doxygen](https://github.com/doxygen/doxygen/pull/12528)**, **[libtorrent](https://github.com/arvidn/libtorrent/pull/9518)**, **[GTSAM](https://github.com/borglab/gtsam/pull/3117)**, **[FLINT](https://github.com/flintlib/flint/pull/3081)** and **[coverage.py](https://github.com/coveragepy/coveragepy/pull/2480)**. [What went wrong in each, and the rest](FIXES.md).
 
 ### Also built
 
